@@ -253,4 +253,4 @@ This implementation follows Git's internals closely. To learn more:
 
 ## Author
 
-Built to understand Git internals from scratch.
+Built by Utkarsh Dubey to understand Git internals from scratch.
